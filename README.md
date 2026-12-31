@@ -7,6 +7,7 @@ Currently a Research Writing Intern at Multiomics.
 | Project | Tools |
 |---------|-------|
 | [Plant Growth Analysis](https://github.com/Hateem-amir012/Plant-Growth-Analysis-R) | R, ggplot2, ANOVA, regression |
+| [Heart Disease Data Analysis](https://github.com/Hateem-amir012/Heart-Disease-Analysis-R) | R, ggplot2, t-test, chi-square, ANOVA |
 | [Web Scraping: 1,000 books](https://github.com/Hateem-amir012/CodeAlpha_WebScraping) | Python, BeautifulSoup |
 | [Exploratory Data Analysis](https://github.com/Hateem-amir012/CodeAlpha_EDA) | Python, pandas, scipy |
 | [Data Visualization](https://github.com/Hateem-amir012/CodeAlpha_DataVisualization) | Python, seaborn, plotly |
